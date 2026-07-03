@@ -1,4 +1,48 @@
-## Hi there 👋
+# Hi 👋, I'm Yuvraj Mandloi
+
+## 💻 About Me
+
+🎓 IMCA Student (IPS Academy, Indore)
+
+🌱 Currently Learning
+- Core Java
+- Spring Boot
+- MySQL
+- React
+
+🎯 Goal
+Become a Java Full Stack Developer.
+
+---
+
+## 🛠️ Skills
+
+- Java
+- HTML
+- CSS
+- JavaScript
+- MySQL
+- Git
+- GitHub
+
+---
+
+## 📚 Currently Working On
+
+- Core Java
+- Java Collections
+- DSA in Java
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/yuvraj-mandloi-44b948286/
+- Email: yuvimandloi244@gmail.com
+
+---
+
+⭐ Thank you for visiting my profile!
 
 <!--
 **yuvimandloi/yuvimandloi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
