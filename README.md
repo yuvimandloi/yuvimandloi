@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./github-banner.png" alt="Yuvraj Mandloi Banner" width="100%">
+</p>
 # Hi 👋, I'm Yuvraj Mandloi
 
 ## 💻 About Me
