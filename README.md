@@ -1,7 +1,12 @@
 <p align="center">
-  <img src="./github-banner.png" alt="Yuvraj Mandloi Banner" width="100%">
+  <img src="./github-banner.png" width="100%">
 </p>
-# Hi 👋, I'm Yuvraj Mandloi
+
+<h1 align="center">Hi 👋, I'm Yuvraj Mandloi</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=26&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Core+Java+%7C+Spring+Boot;React+%7C+MySQL;Always+Learning+New+Technologies" alt="Typing SVG" />
+</p>
 
 ## 💻 About Me
 
